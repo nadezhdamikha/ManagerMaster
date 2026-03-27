@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">ManagerMaster</string>
+
+    <!-- AddRecordScreen -->
+    <string name="new_record">Новая запись</string>
+    <string name="edit_record">Редактирование</string>
+    <string name="client">Клиент</string>
+    <string name="service">Услуга</string>
+    <string name="date">Дата</string>
+    <string name="select_date">Выбрать дату</string>
+    <string name="free_time">Свободное время</string>
+    <string name="payment_status">Статус оплаты</string>
+    <string name="paid">Оплачено</string>
+    <string name="unpaid">Ожидает</string>
+    <string name="save">Сохранить</string>
+    <string name="ok">OK</string>
+    <string name="new_client">Новый клиент</string>
+    <string name="full_name">ФИО</string>
+    <string name="add">Добавить</string>
+    <string name="cancel">Отмена</string>
+    <string name="select">Выбрать...</string>
+
+    <!-- RecordsScreen -->
+    <string name="selected_date">Выбранная дата</string>
+    <string name="no_records">У вас еще нет записей</string>
+    <string name="no_records_hint">Нажмите на кнопку + и создайте\nпервую запись прямо сейчас</string>
+    <string name="upcoming_records">Ближайшие записи</string>
+    <string name="completed_records">Завершенные записи</string>
+    <string name="edit">Редактировать</string>
+    <string name="delete">Удалить</string>
+
+    <!-- AddServiceScreen -->
+    <string name="new_service">Новая услуга</string>
+    <string name="service_name">Название услуги</string>
+    <string name="service_price">Стоимость (₽)</string>
+    <string name="service_duration">Длительность (мин)</string>
+    <string name="service_category">Категория</string>
+    <string name="create_service">Создать услугу</string>
+
+    <!-- ServicesScreen -->
+    <string name="search">Поиск</string>
+    <string name="add_service">Добавить услугу</string>
+    <string name="minutes">мин</string>
+    <string name="currency">₽</string>
+</resources>

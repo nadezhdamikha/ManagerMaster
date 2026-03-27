@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MySplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/gradient_middle</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/beauty_master</item>
+        <item name="postSplashScreenTheme">@style/Theme.ManagerMaster</item>
+    </style>
+    <style name="Theme.ManagerMaster" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
+
